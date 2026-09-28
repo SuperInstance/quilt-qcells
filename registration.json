@@ -1,0 +1,41 @@
+{
+  "claims": {
+    "P1": {
+      "claim": "Ledger replay reproduces micromoth simulate() EXACTLY for every battery circuit: rebuilt.data == wrapped.data (the ledger is the circuit); statevector == (bit-exact); sealed counts == and fold exactly from the EFFECT/collapse rows; PROOF and VIEW digests re-derive by replay; init payloads pin-verified.",
+      "status": "PENDING"
+    },
+    "P2": {
+      "claim": "The fnv1a-64 chain verifies from genesis 0x0000000000000000 for every ledger in the battery; every exported line round-trips canonical JSON; BIND rows carry only primitive ops (no y/z/ry/t sugar ever enters a ledger).",
+      "status": "PENDING"
+    },
+    "P3": {
+      "claim": "Single-byte tamper of any ledger row \u2014 exhaustive id/kind/prev flips over every row of every ledger \u2014 is detected fail-closed at exactly the tampered row; forged-tail and forged-payload attacks are caught by anchor and init-pin respectively.",
+      "status": "PENDING"
+    },
+    "P4": {
+      "claim": "Determinism crown: two independent builds of the same circuit with the same seed produce byte-identical ledgers (sha256 equal); unsealed sampling is honestly excluded (the hole).",
+      "status": "PENDING"
+    }
+  },
+  "created_utc": "2026-09-28T05:45:00Z",
+  "expected_micromoth_sha256": "bbd10ac2ffd4dd8bdee86480866107b3c0917ab09286b1d9e2ed144faed482df",
+  "note": "claims registered BEFORE any conformance run; seals bind the claims to the exact code version under test. If any seal is stale at run time the run refuses (fail-closed); the remedy is re-register + re-run.",
+  "seals": {
+    "conformance.py": {
+      "mtime": 1790574298.3715012,
+      "sha256": "4643ada31ddc819f0629ef25c24272d6151323dc4fa9768c35be3a01f9681ae1",
+      "size": 26182
+    },
+    "micromoth.py": {
+      "mtime": 1790573992.704298,
+      "sha256": "bbd10ac2ffd4dd8bdee86480866107b3c0917ab09286b1d9e2ed144faed482df",
+      "size": 12228
+    },
+    "qcells.py": {
+      "mtime": 1790574103.7763548,
+      "sha256": "fb4f54e7bd76df165e46f0173ea1d5867f5fc5a408e9a77f3f41e445581cdcea",
+      "size": 25009
+    }
+  },
+  "task": "49-c"
+}
