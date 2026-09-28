@@ -1,0 +1,17 @@
+key-leak scan (task 49-c) — pre-push, repo=quilt-qcells
+
+regex ghp_token    hits=0
+regex github_pat   hits=0
+regex sk_key       hits=0
+regex moth_key     hits=0
+regex apikey_val   hits=0
+env value DATABASE_URL       (len 36) hits=0
+env value MOTH_KEY           (len 27) hits=0
+env value DEEPSEEK_API_KEY   (len 35) hits=0
+env value GITHUB_TOKEN       (len 40) hits=0
+env value GH_TOKEN           (len 40) hits=0
+env value MOTH_KEY           (len 27) hits=0
+env value DEEPSEEK_API_KEY   (len 35) hits=0
+env value TYPESAFE_API_KEY   (len 108) hits=0
+
+TOTAL HITS: 0 -> CLEAN
