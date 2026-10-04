@@ -52,3 +52,14 @@ Unseeded counts remain the design's honest hole: they are minted
 `EFFECT/UNSEALED` (seed: null) and excluded from every determinism claim.
 
 Python 3 stdlib + `micromoth.py` only. No network calls.
+
+## Documentation
+
+Wave-69 docs layer (added; nothing above was changed). Route by audience:
+
+- Zero-shot agent entry point: [docs/ONBOARDING.md](docs/ONBOARDING.md)
+- End users of the cell-ledger wrapper and conformance harness: [docs/USER-GUIDE.md](docs/USER-GUIDE.md)
+- Developers extending the code: [docs/DEVELOPER-GUIDE.md](docs/DEVELOPER-GUIDE.md)
+- Engineers operating / reviewing the system: [docs/ENGINEERING-NOTES.md](docs/ENGINEERING-NOTES.md)
+- Executives deciding investment: [docs/CTO-BRIEF.md](docs/CTO-BRIEF.md)
+- Index of all deeper knowledge: [docs/KNOWLEDGE-MAP.md](docs/KNOWLEDGE-MAP.md)
